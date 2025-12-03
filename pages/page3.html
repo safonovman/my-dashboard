@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Подчинение - Калинин А.В.</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 2px solid #2c3e50;
+            padding-bottom: 20px;
+        }
+        
+        .main-person {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 40px;
+            margin-bottom: 50px;
+            flex-wrap: wrap;
+        }
+        
+        .photo-placeholder {
+            width: 180px;
+            height: 240px;
+            background: linear-gradient(135deg, #e0e0e0, #b0b0b0);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #666;
+            font-size: 14px;
+            border: 1px solid #ccc;
+        }
+        
+        .person-info {
+            text-align: center;
+        }
+        
+        .person-name {
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #2c3e50;
+        }
+        
+        .person-title {
+            font-size: 18px;
+            color: #34495e;
+            margin-bottom: 20px;
+            max-width: 300px;
+        }
+        
+        .total-count {
+            background: #27ae60;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 8px;
+            font-size: 32px;
+            font-weight: bold;
+            display: inline-block;
+        }
+        
+        .total-count span {
+            font-size: 16px;
+            display: block;
+            margin-top: 5px;
+            font-weight: normal;
+        }
+        
+        .departments {
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+            margin-bottom: 50px;
+            flex-wrap: wrap;
+        }
+        
+        .department {
+            text-align: center;
+        }
+        
+        .department-name {
+            font-size: 18px;
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            max-width: 250px;
+        }
+        
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+        
+        .stat-group {
+            text-align: center;
+        }
+        
+        .stat-header {
+            font-size: 20px;
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+        }
+        
+        .stat-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+            padding: 10px 0;
+            border-bottom: 1px dashed #ddd;
+            min-width: 200px;
+        }
+        
+        .stat-label {
+            font-size: 16px;
+            color: #7f8c8d;
+            text-align: left;
+        }
+        
+        .stat-value {
+            font-size: 24px;
+            font-weight: bold;
+            color: #27ae60;
+        }
+        
+        @media (max-width: 768px) {
+            .main-person {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .departments {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .stats {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Структура подчинения</h1>
+        </div>
+        
+        <div class="main-person">
+            <div class="photo-placeholder">
+                Фото Калинина А.В.
+            </div>
+            
+            <div class="person-info">
+                <div class="person-name">Калинин А.В.</div>
+                <div class="person-title">Первый заместитель Губернатора ЯНАО</div>
+                <div class="total-count">
+                    208
+                    <span>чел.</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="departments">
+            <div class="department">
+                <div class="department-name">Департамент экономики ЯНАО</div>
+                <div class="person-name">Миронов В.В.</div>
+            </div>
+            
+            <div class="department">
+                <div class="department-name">Департамент имущественных отношений ЯНАО</div>
+                <div class="person-name">Гилёва И.В.</div>
+            </div>
+        </div>
+        
+        <div class="stats">
+            <div class="stat-group">
+                <div class="stat-header">Департамент экономики</div>
+                
+                <div class="stat-row">
+                    <div class="stat-label">ОБЩАЯ ЧИСЛЕННОСТЬ</div>
+                    <div class="stat-value">111</div>
+                </div>
+                
+                <div class="stat-row">
+                    <div class="stat-label">ГОСУДАРСТВЕННЫЕ СЛУЖАЩИЕ</div>
+                    <div class="stat-value">85</div>
+                </div>
+                
+                <div class="stat-row">
+                    <div class="stat-label">РАБОТНИКИ (НЕ ГГС)</div>
+                    <div class="stat-value">26</div>
+                </div>
+            </div>
+            
+            <div class="stat-group">
+                <div class="stat-header">Департамент имущественных отношений</div>
+                
+                <div class="stat-row">
+                    <div class="stat-label">ОБЩАЯ ЧИСЛЕННОСТЬ</div>
+                    <div class="stat-value">97</div>
+                </div>
+                
+                <div class="stat-row">
+                    <div class="stat-label">ГОСУДАРСТВЕННЫЕ СЛУЖАЩИЕ</div>
+                    <div class="stat-value">77</div>
+                </div>
+                
+                <div class="stat-row">
+                    <div class="stat-label">РАБОТНИКИ (НЕ ГГС)</div>
+                    <div class="stat-value">20</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

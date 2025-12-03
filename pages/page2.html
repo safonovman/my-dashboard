@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Количество сотрудников в подчинении членов правительства ЯНАО</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f5f5f5;
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .table-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+        }
+        .person-card {
+            background-color: white;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            padding: 20px;
+            width: 280px;
+            box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .photo-placeholder {
+            width: 120px;
+            height: 150px;
+            background-color: #e0e0e0;
+            border-radius: 8px;
+            margin: 0 auto 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #777;
+            font-size: 14px;
+            border: 1px solid #ccc;
+            overflow: hidden;
+        }
+        .photo-placeholder img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: none;
+        }
+        .person-name {
+            font-weight: bold;
+            margin-bottom: 5px;
+            color: #2c3e50;
+            font-size: 1.1em;
+        }
+        .person-title {
+            color: #7f8c8d;
+            margin-bottom: 15px;
+            font-size: 0.9em;
+            min-height: 40px;
+        }
+        .person-count {
+            font-size: 1.3em;
+            color: #27ae60;
+            font-weight: bold;
+            text-align: center;
+            border-top: 2px solid #eee;
+            padding-top: 15px;
+            margin-top: 15px;
+        }
+        @media (max-width: 768px) {
+            .person-card {
+                width: 100%;
+                max-width: 350px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>ОБЩЕЕ КОЛИЧЕСТВО СОТРУДНИКОВ, НАХОДЯЩИХСЯ В ПОДЧИНЕНИИ ЧЛЕНА ПРАВИТЕЛЬСТВА ЯНАО</h1>
+    <div class="table-container">
+        <div class="person-card">
+            <div class="photo-placeholder">
+                Фото отсутствует
+                <img src="pages/pic/Kal.png" alt="Калинин А.В."> 
+            </div>
+            <div class="person-name">Калинин А.В.</div>
+            <div class="person-title">Первый заместитель Губернатора ЯНАО</div>
+            <div class="person-count">208 чел.</div>
+        </div>
+        <div class="person-card">
+            <div class="photo-placeholder">
+                Фото отсутствует
+                 <img src="pages/pic/Nov.png" alt="Новосёлова И.И."> 
+            </div>
+            <div class="person-name">Новосёлова И.И.</div>
+            <div class="person-title">Первый заместитель Губернатора ЯНАО</div>
+            <div class="person-count">305 чел.</div>
+        </div>
+        <div class="person-card">
+            <div class="photo-placeholder">
+                Фото отсутствует
+                <!-- <img src="gurariy.jpg" alt="Гурарий Е.М."> -->
+            </div>
+            <div class="person-name">Гурарий Е.М.</div>
+            <div class="person-title">Заместитель Губернатора ЯНАО</div>
+            <div class="person-count">457 чел.</div>
+        </div>
+        <div class="person-card">
+            <div class="photo-placeholder">
+                Фото отсутствует
+                <!-- <img src="emelyanov.jpg" alt="Емельянов А.П."> -->
+            </div>
+            <div class="person-name">Емельянов А.П.</div>
+            <div class="person-title">Заместитель Губернатора ЯНАО</div>
+            <div class="person-count">191 чел.</div>
+        </div>
+        <div class="person-card">
+            <div class="photo-placeholder">
+                Фото отсутствует
+                <!-- <img src="svintsova.jpg" alt="Свинцова А.П."> -->
+            </div>
+            <div class="person-name">Свинцова А.П.</div>
+            <div class="person-title">Заместитель Губернатора директор департамента финансов ЯНАО</div>
+            <div class="person-count">129 чел.</div>
+        </div>
+        <div class="person-card">
+            <div class="photo-placeholder">
+                Фото отсутствует
+                <!-- <img src="garanin.jpg" alt="Гаранин А.М."> -->
+            </div>
+            <div class="person-name">Гаранин А.М.</div>
+            <div class="person-title">Заместитель Губернатора директор департамента природных ресурсов и экологии ЯНАО</div>
+            <div class="person-count">301 чел.</div>
+        </div>
+        <div class="person-card">
+            <div class="photo-placeholder">
+                Фото отсутствует
+                <!-- <img src="karasev.jpg" alt="Карасёв С.В."> -->
+            </div>
+            <div class="person-name">Карасёв С.В.</div>
+            <div class="person-title">Заместитель Губернатора директор департамента государственного жилищного надзора ЯНАО</div>
+            <div class="person-count">215 чел.</div>
+        </div>
+        <div class="person-card">
+            <div class="photo-placeholder">
+                Фото отсутствует
+                <!-- <img src="klementyev.jpg" alt="Климентьев С.В."> -->
+            </div>
+            <div class="person-name">Климентьев С.В.</div>
+            <div class="person-title">Заместитель Губернатора директор департамента внутренней политики ЯНАО</div>
+            <div class="person-count">166 чел.</div>
+        </div>
+        <div class="person-card">
+            <div class="photo-placeholder">
+                Фото отсутствует
+                <!-- <img src="oboltin.jpg" alt="Оболтин К.М."> -->
+            </div>
+            <div class="person-name">Оболтин К.М.</div>
+            <div class="person-title">Заместитель Губернатора директор департамента информационных технологий и связи ЯНАО</div>
+            <div class="person-count">160 чел.</div>
+        </div>
+        <div class="person-card">
+            <div class="photo-placeholder">
+                Фото отсутствует
+                <!-- <img src="podoroga.jpg" alt="Подорога А.А."> -->
+            </div>
+            <div class="person-name">Подорога А.А.</div>
+            <div class="person-title">Заместитель Губернатора управляющий делами Правительства ЯНАО</div>
+            <div class="person-count">283 чел.</div>
+        </div>
+    </div>
+
+    <script>
+        // Пример кода для загрузки фото, когда они появятся
+        // Для каждого элемента с классом .photo-placeholder нужно:
+        // 1. Удалить текст "Фото отсутствует"
+        // 2. Раскомментировать тег <img> внутри
+        // 3. Указать правильный путь к изображению в атрибуте src
+        // 4. Показать изображение с помощью display: block
+    </script>
+</body>
+</html>
